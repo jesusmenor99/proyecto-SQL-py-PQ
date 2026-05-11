@@ -1,3 +1,5 @@
+README de: consultas_ventas.py
+
 # Sistema de Consultas - Base de Datos de Ventas
 
 ## Requisitos

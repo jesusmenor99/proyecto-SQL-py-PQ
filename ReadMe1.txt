@@ -1,3 +1,4 @@
+README de: etl_ventas_totales.py
 # ETL - Ventas Totales
 
 ## ¿Qué hace este script?
